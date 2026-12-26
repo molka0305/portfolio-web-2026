@@ -1,0 +1,31 @@
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Configuration locale et informations sensibles
+.env
+.env.*
+!.env.example
+/config/connexion.php
+
+# Fichiers de sauvegarde
+*.sql~
+*.zip
+*.rar
+
+# Dépendances
+vendor/
+node_modules/
+
+# Configuration des éditeurs
+.vscode/
+.idea/

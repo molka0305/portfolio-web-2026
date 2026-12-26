@@ -1,0 +1,13 @@
+
+<?php
+
+// Démarrer la session si elle n'est pas déjà active
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+
+// Vérifier si l'administrateur est connecté
+if (!isset($_SESSION['admin_id'])) {
+    header('Location: login.php');
+    exit();
+}
